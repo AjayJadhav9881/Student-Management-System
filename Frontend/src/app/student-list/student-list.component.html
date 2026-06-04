@@ -1,0 +1,18 @@
+
+<table border="2" width="700px" style="text-align: center;">
+    <tr>
+        <th>id</th>
+        <th>Name</th>
+        <th>City</th>
+        <th>Marks</th>
+        <th style="width: 200px;">Actions</th>
+    </tr>
+    <tr *ngFor="let s1 of studentDetails">
+        <td>{{s1.id}}</td>
+        <td>{{s1.name}}</td>
+        <td>{{s1.city}}</td>
+        <td>{{s1.marks}}</td>
+        <button style="width: 100px;" (click)="deleteStudent(s1.id)">Delete</button>
+        <button style="width: 100px;">Update</button>
+    </tr>
+</table>
